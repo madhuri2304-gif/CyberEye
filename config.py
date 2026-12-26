@@ -1,0 +1,31 @@
+
+# CYBEREYE DASHBOARD CONFIGURATION
+
+WIDTH = 1200
+HEIGHT = 700
+FPS = 60
+
+WINDOW_TITLE = "CyberEye - Security Dashboard"
+
+# Background
+BACKGROUND = (7, 12, 24)
+PANEL = (13, 23, 40)
+PANEL_LIGHT = (19, 34, 54)
+
+# Colours
+CYAN = (0, 220, 255)
+BLUE = (35, 125, 255)
+GREEN = (0, 255, 150)
+RED = (255, 65, 85)
+YELLOW = (255, 195, 55)
+
+WHITE = (235, 245, 255)
+GREY = (135, 155, 175)
+BORDER = (30, 75, 105)
+
+# Font sizes
+FONT_NAME = "consolas"
+TITLE_SIZE = 27
+HEADING_SIZE = 18
+NORMAL_SIZE = 15
+SMALL_SIZE = 12
